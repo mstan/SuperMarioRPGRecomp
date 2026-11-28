@@ -1,0 +1,5 @@
+schema = 1
+identity_file = "rom_identity.txt"
+cfg_roots = true
+no_host_root_scan = true
+profiles = ["tier2_coverage.json"]
