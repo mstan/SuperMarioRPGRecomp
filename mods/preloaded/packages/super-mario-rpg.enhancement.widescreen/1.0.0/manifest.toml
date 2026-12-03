@@ -1,9 +1,9 @@
 format_version = 1
 id = "super-mario-rpg.enhancement.widescreen"
 version = "1.0.0"
-name = "Super Mario RPG Widescreen (Experimental)"
+name = "Widescreen"
 author = "mstan"
-description = "Experimental widescreen custom renderer. Disabled by default; normal play uses the original 4:3 renderer."
+description = "Reveals more of the map and existing battle backdrop borders. Enabled by default; Off uses the original view."
 license = "MIT"
 resolver = "declarative"
 save_compatibility = "shared"
@@ -14,10 +14,10 @@ rom_sha256 = "740646f3535bfb365ca44e70d46ab433467b142bd84010393070bd0b141af853"
 
 [[feature]]
 id = "widescreen"
-name = "Widescreen (Experimental)"
-description = "Enable the experimental custom renderer to reveal more of the map and existing battle backdrop borders. Disable for the original 4:3 renderer. Menus and title retain the native view. Some actor effects remain incomplete."
+name = "Widescreen"
+description = "Reveal more of the map and existing battle backdrop borders. Disable for the original 4:3 renderer. Menus and title retain the native view. Some actor effects remain incomplete."
 group = "Display"
-default_enabled = false
+default_enabled = true
 
 [[option]]
 feature = "widescreen"
@@ -30,7 +30,7 @@ default = "fit"
 
 [[option.choice]]
 value = "fit"
-label = "Fit to window"
+label = "Fit to screen"
 
 [[option.choice]]
 value = "16:9"
@@ -39,6 +39,10 @@ label = "16:9"
 [[option.choice]]
 value = "21:9"
 label = "21:9"
+
+[[option.choice]]
+value = "32:9"
+label = "32:9"
 
 [[plugin]]
 feature = "widescreen"
