@@ -40,7 +40,8 @@ static void smrpg_widescreen_activate(void) {
     }
     if (strcmp(option.id, "aspect") == 0)
       g_smrpg_aspect = strcmp(option.value, "16:9") == 0 ? 1 :
-                      strcmp(option.value, "21:9") == 0 ? 2 : 0;
+                      strcmp(option.value, "21:9") == 0 ? 2 :
+                      strcmp(option.value, "32:9") == 0 ? 3 : 0;
   }
 }
 
