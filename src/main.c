@@ -40,7 +40,7 @@ int main(int argc, char **argv) {
       .expected_crc32_hex = SNESRECOMP_ROM_EXPECTED_CRC32,
       .game_id = "super-mario-rpg-us", .build_version = SNESRECOMP_BUILD_VERSION,
       .game_info = SmrpgGameInfo(), .num_players = 1, .debug_port = 4386,
-      .sram_path = "saves/smrpg.srm", .state_menu_hotkeys = 1,
+      .sram_path = "saves/smrpg.srm",
       .rewind_settings = 1, .in_game_launcher = 1, .widescreen_supported = 1,
       .prepare_frame = prepare_frame, .draw_frame = draw_frame,
       .on_rom_loaded = SmrpgRendererSetRom, .on_reset = SmrpgRendererReset,
